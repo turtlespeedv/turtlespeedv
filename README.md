@@ -1,4 +1,5 @@
-## Helloo this is vedansh, i am learning to build scalable ai platforms and all the nitty gritty technicalities that come with it. Looking forward to collaborate on projects!
+## Helloo this is vedansh✨
+I am learning to build scalable ai platforms and all the nitty gritty technicalities that come with it. Looking forward to collaborate on projects!🚀
 
 <!--
 **turtlespeedv/turtlespeedv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
